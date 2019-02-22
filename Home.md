@@ -6,9 +6,4 @@ Primary mode display that includes the following symbolic information:
 • Pitch — scale and horizon relative to boresight
 • Roll — scale and horizon relative to boresight
 • Heading — horizon, HIS, and digital readouts
-FIGURE 4.16
-HGS primary mode symbology: in-flight.
-.792 M
-275 GS
-250 CRS
-FMS2
+
